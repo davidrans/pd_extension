@@ -3,9 +3,6 @@
 A Chrome extension that adds a few shortcuts and checks to Axon Evidence Search, RMS, and Draft One pages.
 
 ## Installing
-
-No GitHub account is needed.
-
 **[Download pd-extension.zip](../../raw/HEAD/pd-extension.zip)**
 
 1. Unzip it somewhere it can stay. Chrome reads the extension from those files
